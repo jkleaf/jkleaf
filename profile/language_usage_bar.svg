@@ -1,0 +1,27 @@
+<svg xmlns="http://www.w3.org/2000/svg" width="1200" height="94" viewBox="0 0 1200 94" role="img" aria-labelledby="title desc">
+<title id="title">Programming language usage</title>
+<desc id="desc">Language usage by code bytes: JavaScript 21.9%, C 19.4%, Python 15.6%, C++ 14.2%, Java 10.5%, C# 9.7%, Other 8.6%</desc>
+<rect x="14.000" y="24" width="252.408" height="8" fill="#394553"><title>JavaScript 21.9%</title></rect>
+<rect x="269.408" y="24" width="224.297" height="8" fill="#5c666a"><title>C 19.4%</title></rect>
+<rect x="496.705" y="24" width="180.195" height="8" fill="#46635e"><title>Python 15.6%</title></rect>
+<rect x="679.900" y="24" width="164.011" height="8" fill="#596164"><title>C++ 14.2%</title></rect>
+<rect x="846.911" y="24" width="121.677" height="8" fill="#67574b"><title>Java 10.5%</title></rect>
+<rect x="971.588" y="24" width="112.314" height="8" fill="#535d70"><title>C# 9.7%</title></rect>
+<rect x="1086.902" y="24" width="99.098" height="8" fill="#444c50"><title>Other 8.6%</title></rect>
+<g font-family="Segoe UI, Ubuntu, Helvetica, Arial, sans-serif" font-size="20" fill="#adb2b5">
+<circle cx="70.80" cy="65" r="5.5" fill="#394553"/>
+<text x="83.80" y="72" textLength="179.20" lengthAdjust="spacingAndGlyphs">JavaScript 21.9%</text>
+<circle cx="294.00" cy="65" r="5.5" fill="#5c666a"/>
+<text x="307.00" y="72" textLength="74.00" lengthAdjust="spacingAndGlyphs">C 19.4%</text>
+<circle cx="412.00" cy="65" r="5.5" fill="#46635e"/>
+<text x="425.00" y="72" textLength="136.00" lengthAdjust="spacingAndGlyphs">Python 15.6%</text>
+<circle cx="592.00" cy="65" r="5.5" fill="#596164"/>
+<text x="605.00" y="72" textLength="98.80" lengthAdjust="spacingAndGlyphs">C++ 14.2%</text>
+<circle cx="734.80" cy="65" r="5.5" fill="#67574b"/>
+<text x="747.80" y="72" textLength="111.20" lengthAdjust="spacingAndGlyphs">Java 10.5%</text>
+<circle cx="890.00" cy="65" r="5.5" fill="#535d70"/>
+<text x="903.00" y="72" textLength="74.00" lengthAdjust="spacingAndGlyphs">C# 9.7%</text>
+<circle cx="1008.00" cy="65" r="5.5" fill="#444c50"/>
+<text x="1021.00" y="72" textLength="111.20" lengthAdjust="spacingAndGlyphs">Other 8.6%</text>
+</g>
+</svg>
